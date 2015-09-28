@@ -16,8 +16,8 @@ Look this example code in english of gimp_en.md
     layout: main_gimp
     t:
      en:
-    #Tooltip_Key_fn_etc
       l_tkeyesc: "Close Windows"
+      l_tkeyf1: "Help"
     ---
 
 To translate it to portuguese (pt)
@@ -26,13 +26,13 @@ To translate it to portuguese (pt)
     layout: main_gimp
     t:
      pt:
-    #Tooltip_Key_fn_etc
       l_tkeyesc: "fechar janelas"
+      l_tkeyf1: "Ajuda"
     ---
 All content inside the quotation marks should be translated, not change the block spaces 
 
-[t] 1 space
+[t:] 0 space
 
-[language] 2 spaces
+[LC:] 1 spaces
 
-[function] 3 spaces
+[Shortcut Keys and their Functions:] 2 spaces
