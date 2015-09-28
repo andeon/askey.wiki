@@ -30,6 +30,9 @@ To translate it to portuguese (pt)
       l_tkeyesc: "fechar janelas"
     ---
 All content inside the quotation marks should be translated, not change the block spaces 
+
 [t] 1 space
+
 [language] 2 spaces
-[function] 3 spaces. 
+
+[function] 3 spaces
