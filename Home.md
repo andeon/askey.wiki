@@ -25,7 +25,7 @@ To translate it to portuguese (pt)
     ---
     layout: main_gimp
     t:
-     pt:
+     **pt**:
     #Tooltip_Key_fn_etc
       l_tkeyesc: "fechar janelas"
     ---
