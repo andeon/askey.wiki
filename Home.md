@@ -32,5 +32,7 @@ To translate it to portuguese (pt)
 All content inside the quotation marks should be translated, not change the block spaces 
 
 (t:) 0 space
+
 (LC:) 1 spaces
+
 [Shortcut Keys and their Functions:] 2 spaces
