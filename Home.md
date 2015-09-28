@@ -29,4 +29,7 @@ To translate it to portuguese (pt)
     #Tooltip_Key_fn_etc
       l_tkeyesc: "fechar janelas"
     ---
-All content inside the quotation marks should be translated
+All content inside the quotation marks should be translated, not change the block spaces 
+[t] 1 space
+[language] 2 spaces
+[function] 3 spaces. 
