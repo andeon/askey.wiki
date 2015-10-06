@@ -2,7 +2,7 @@ Askey is a virtual keyboard shortcuts.
 
 This wiki contains information about how translating askey to Non-English. The files to be translating are inside folder "_layouts/dic" at branch gh-pages. 
 
-Follow this structure of nomenclature: Program+languagecode to naming it.
+Follow this structure of nomenclature: Program+LanguageCode to naming it.
 
 ex:
      
