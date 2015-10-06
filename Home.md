@@ -20,7 +20,7 @@ Look this example code in english of gimp_en.md
       l_tkeyf1: "Help"
     ---
 
-To translate it to portuguese (pt)
+To translate it to portuguese (pt) of gimp_pt.md
 
     ---
     layout: main_gimp
