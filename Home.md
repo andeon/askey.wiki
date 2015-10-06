@@ -33,6 +33,6 @@ All content inside the quotation marks should be translated, not change the bloc
 
 (t:) 0 space
 
-(LC:) 1 spaces
+(Language Code:) 1 spaces
 
-[Shortcut Keys and their Functions:] 2 spaces
+(Shortcut Keys) 2 spaces
