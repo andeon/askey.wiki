@@ -54,16 +54,18 @@ ex:
 
       ...
 
-      key_f1: "<tr><td>F1</td><td>Krita Handbook</td><td>Help</td></tr>"
+      key_b: "<tr><td>B</td><td>Change Brush</td><td>Brush</td></tr>
+       <tr><td>Shift+B</td><td>Brushes Window</td><td>Brush</td></tr>
+       <tr><td>Ctrl+B</td><td>Edit Brush Settings</td><td>Brush</td></tr>"
     ---
 
 Where:
 
-F1 = Shortcut
+B = Shortcut
 
-Krita Handbook = Actions
+Change Brush = Actions
 
-Help = Category/Menu
+Brush = Category/Menu
 
 ![Askey](https://github.com/andeon/askey/blob/master/key_explanation.jpg)
 
