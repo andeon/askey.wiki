@@ -43,6 +43,7 @@ Or translate it for Spanish (es) of gimp_es.md
 All content inside the quotation marks should be translated with exception of section "#Popup Table Key explanation" where needs to translate words between tags <td> and </td>. 
 
 ex:
+
     ---
     layout: main_Krita
     t:
