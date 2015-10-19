@@ -40,7 +40,7 @@ Or translate it for Spanish (es) of gimp_es.md
       tooltip_f1: "Ayuda"
     ---
 
-All content inside the quotation marks should be translated with exception of section "#Popup Table Key explanation" where needs to translate words between tags `<td> and </td>`. 
+All content inside the quotation marks should be translated with exception of section "#Popup Table Key explanation" where needs to translate words between tags `<td>` and `</td>`. 
 
 ex:
 
@@ -52,9 +52,10 @@ ex:
       ...
       key_f1: "<tr><td>F1</td><td>Krita Handbook</td><td>Help</td></tr>"
     ---
+Where:
 F1 = Shortcut
 Krita Handbook = Actions
-Help = Category
+Help = Category/Menu
 
 * Not change the block spaces in .md files
 
