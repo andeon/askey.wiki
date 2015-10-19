@@ -56,13 +56,16 @@ ex:
     ---
 
 Where:
-
 F1 = Shortcut
+
 Krita Handbook = Actions
+
 Help = Category/Menu
 
 
- Not change the block spaces in .md files
+***
+
+Not change the block spaces in .md files
 
 (t:) 0 space
 
