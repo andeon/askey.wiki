@@ -20,7 +20,7 @@ Look this example code in english of gimp_en.md
       tooltip_f1: "Help"
     ---
 
-To translate it to portuguese (pt) of gimp_pt.md
+To translate it for portuguese (pt) of gimp_pt.md
 
     ---
     layout: main_gimp
@@ -29,6 +29,18 @@ To translate it to portuguese (pt) of gimp_pt.md
       tooltip_esc: "fechar janelas"
       tooltip_f1: "Ajuda"
     ---
+
+Or translate it for Spanish (es) of gimp_es.md
+
+    ---
+    layout: main_gimp
+    t:
+     es:
+      tooltip_esc: "Cerrar diálogo"
+      tooltip_f1: "Ayuda"
+    ---
+
+
 All content inside the quotation marks should be translated, not change the block spaces 
 
 (t:) 0 space
