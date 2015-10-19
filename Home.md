@@ -36,7 +36,7 @@ Or translate it for Spanish (es) of gimp_es.md
     layout: main_gimp
     t:
      es:
-      tooltip_esc: "Cerrar diálogo"
+      tooltip_esc: "Cerrar Diálogo"
       tooltip_f1: "Ayuda"
     ---
 
