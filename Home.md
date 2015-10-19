@@ -16,7 +16,7 @@ Look this example code in english of gimp_en.md
     layout: main_gimp
     t:
      en:
-      tooltip_esc: "Close Windows"
+      tooltip_esc: "Close Dialogs"
       tooltip_f1: "Help"
     ---
 
@@ -26,7 +26,7 @@ To translate it for portuguese (pt) of gimp_pt.md
     layout: main_gimp
     t:
      pt:
-      tooltip_esc: "fechar janelas"
+      tooltip_esc: "Fechar Diálogos"
       tooltip_f1: "Ajuda"
     ---
 
