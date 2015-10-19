@@ -47,4 +47,4 @@ All content inside the quotation marks should be translated, not change the bloc
 
 (Language Code:) 1 spaces
 
-(Shortcut Keys) 2 spaces
+(functions of Shortcut Keys) 2 spaces
