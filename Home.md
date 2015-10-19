@@ -63,6 +63,7 @@ Krita Handbook = Actions
 
 Help = Category/Menu
 
+![Askey](https://github.com/andeon/askey/blob/master/screenshot.jpg)
 
 ***
 
