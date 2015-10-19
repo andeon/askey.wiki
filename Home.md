@@ -49,15 +49,20 @@ ex:
     t:
      en:
       tooltip_f1: "Krita Handbook"
+
       ...
+
       key_f1: "<tr><td>F1</td><td>Krita Handbook</td><td>Help</td></tr>"
     ---
+
 Where:
+
 F1 = Shortcut
 Krita Handbook = Actions
 Help = Category/Menu
 
-* Not change the block spaces in .md files
+
+ Not change the block spaces in .md files
 
 (t:) 0 space
 
