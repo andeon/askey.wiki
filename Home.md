@@ -77,4 +77,4 @@ Brush = Category/Menu
 
 (Language Code:) 1 spaces
 
-(Functions of Shortcut Keys) 2 spaces
+(Declared Variables) 2 spaces
