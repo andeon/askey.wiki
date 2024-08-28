@@ -1,6 +1,7 @@
 Askey is a virtual keyboard shortcuts.
 
-![Askey](https://github.com/andeon/askey/blob/master/screenshot.jpg)
+![Askey](https://github.com/user-attachments/assets/e56ebec6-2ae1-4e79-8796-5774227003db)
+
 
 This wiki contains information about how translating askey to Non-English. The files to be translating are inside folder "_layouts/dic" at branch gh-pages. 
 
@@ -67,7 +68,8 @@ Change Brush = Actions
 
 Brush = Category/Menu
 
-![Askey](https://github.com/andeon/askey/blob/master/key_explanation.jpg)
+![key Explanation](https://github.com/user-attachments/assets/fb14016e-b527-428a-b74e-a3fe65a8a568)
+
 
 ***
 
