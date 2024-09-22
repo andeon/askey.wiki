@@ -3,9 +3,9 @@ Askey is a virtual keyboard shortcuts.
 ![Askey](https://github.com/user-attachments/assets/e56ebec6-2ae1-4e79-8796-5774227003db)
 
 
-This wiki contains information about how translating askey to Non-English. The files to be translating are inside folder "_layouts/dic" at branch gh-pages. 
+This wiki contains information about how translating askey to Non-English. The files to be translating are inside folder "_data/lang/" at branch gh-pages. 
 
-Follow this structure of nomenclature: Program+LanguageCode to naming it.
+Follow this structure of nomenclature: Program+_LanguageCode to naming it.
 
 ex:
      
@@ -18,7 +18,6 @@ Look this example code in english of gimp_en.md
     ---
     layout: main_gimp
     t:
-     en:
       tooltip_esc: "Close Dialogs"
       tooltip_f1: "Help"
     ---
@@ -28,7 +27,6 @@ To translate it for portuguese (pt) of gimp_pt.md
     ---
     layout: main_gimp
     t:
-     pt:
       tooltip_esc: "Fechar Diálogos"
       tooltip_f1: "Ajuda"
     ---
@@ -38,7 +36,6 @@ Or translate it for Spanish (es) of gimp_es.md
     ---
     layout: main_gimp
     t:
-     es:
       tooltip_esc: "Cerrar Diálogo"
       tooltip_f1: "Ayuda"
     ---
@@ -50,7 +47,6 @@ ex:
     ---
     layout: main_Krita
     t:
-     en:
       tooltip_f1: "Krita Handbook"
 
       ...
@@ -76,7 +72,5 @@ Brush = Category/Menu
 **Not change the block spaces in .md files
 
 (t:) 0 space
-
-(Language Code:) 1 spaces
 
 (Declared Variables) 2 spaces
